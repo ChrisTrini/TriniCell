@@ -1,0 +1,68 @@
+Printed output of analysis/harvester_model.py for TriniCell v0.1.0, run 8 December 2026
+(numpy 2.5.3, scipy 1.18.1, magpylib 6.3.0). Calculated, not measured.
+
+=== Baseline: six-magnet shuttle, four coils ===
+moving mass 1.44 g | 4 coils x 1000 turns | wire 21 um | 983 ohm per coil, 3931 ohm in series
+peak Bz at coil mid-plane 0.32 T | EMF constant peak 10.14 V s/m
+electrical damping, coils shorted: peak 0.0262, stroke mean 0.0168 N s/m
+eddy drag: lid 0.00106, base 0.00043 N s/m (titanium grade 5, 0.20 mm)
+excitation                   matched uW  doubler uW @V   bridge uW @V   EMF pk  v pk m/s  moving
+sine 3 m/s2, 2 Hz, level           13.8      8.9 @1.00      6.4 @0.40     1.07     0.110     69%
+sine 1.5 m/s2, 2 Hz, level          0.0      0.0 @0.10      0.0 @0.05     0.01     0.001     14%
+sine 5 m/s2, 2 Hz, level           23.6     15.8 @1.60     12.9 @0.65     2.02     0.212     57%
+tilt +/-25 deg, 1 Hz                9.2      5.8 @1.30      4.5 @0.50     1.61     0.169     35%
+sine 1 m/s2, 2 Hz, level            0.0      0.0 @0.10      0.0 @0.05     0.00     0.000      0%
+mechanical ceiling 4 f m a Z at 3 m/s2, 2 Hz: 173 uW
+stray |B| above the lid: 1 mm: 169 mT, 2 mm: 80.7 mT, 5 mm: 14.5 mT, 10 mm: 2.39 mT, 20 mm: 0.331 mT
+field in the module plane, largest over the stroke (change as the shuttle moves): 20 mm: 17130 uT (16580 uT), 30 mm: 550 uT (447 uT), 50 mm: 33 uT (19 uT), 80 mm: 4 uT (2 uT)
+0.5 mm aluminium sheet against the lid: drag 0.0591 N s/m (351% of the coils' mean damping); against the base: 0.0251 (149%)
+0.5 mm copper sheet against the lid: drag 0.1371 N s/m (815% of the coils' mean damping); against the base: 0.0583 (347%)
+0.5 mm austenitic stainless steel sheet against the lid: drag 0.0032 N s/m (19% of the coils' mean damping); against the base: 0.0014 (8%)
+0.5 mm aluminium sheet 1 mm clear of the lid: 66% of the coils' mean damping
+0.5 mm aluminium sheet 2 mm clear of the lid: 14% of the coils' mean damping
+0.5 mm aluminium sheet 3 mm clear of the lid: 3% of the coils' mean damping
+pull toward a 0.05 mm shield foil 0.30 mm above the magnets: about 1.3 N if saturated, 23 N ideal-plate bound (shuttle weight 0.014 N)
+
+=== Variation: Halbach shuttle, four coils ===
+moving mass 1.44 g | 4 coils x 1000 turns | wire 21 um | 983 ohm per coil, 3931 ohm in series
+peak Bz at coil mid-plane 0.50 T | EMF constant peak 15.13 V s/m
+electrical damping, coils shorted: peak 0.0582, stroke mean 0.0276 N s/m
+eddy drag: lid 0.00018, base 0.00077 N s/m (titanium grade 5, 0.20 mm)
+excitation                   matched uW  doubler uW @V   bridge uW @V   EMF pk  v pk m/s  moving
+sine 3 m/s2, 2 Hz, level           19.8     14.9 @1.30     11.4 @0.50     1.33     0.094     75%
+sine 1.5 m/s2, 2 Hz, level          0.0      0.0 @0.10      0.0 @0.05     0.01     0.001     14%
+sine 5 m/s2, 2 Hz, level           36.2     26.5 @2.00     22.4 @0.80     2.76     0.196     58%
+tilt +/-25 deg, 1 Hz               13.9      9.7 @1.30      7.9 @0.65     2.18     0.157     36%
+sine 1 m/s2, 2 Hz, level            0.0      0.0 @0.10      0.0 @0.05     0.00     0.000      0%
+mechanical ceiling 4 f m a Z at 3 m/s2, 2 Hz: 173 uW
+stray |B| above the lid: 1 mm: 64.2 mT, 2 mm: 28.7 mT, 5 mm: 5.79 mT, 10 mm: 1.21 mT, 20 mm: 0.203 mT
+field in the module plane, largest over the stroke (change as the shuttle moves): 20 mm: 21293 uT (20618 uT), 30 mm: 680 uT (557 uT), 50 mm: 39 uT (23 uT), 80 mm: 4 uT (2 uT)
+0.5 mm aluminium sheet against the lid: drag 0.0048 N s/m (17% of the coils' mean damping); against the base: 0.0448 (163%)
+0.5 mm copper sheet against the lid: drag 0.0111 N s/m (40% of the coils' mean damping); against the base: 0.1040 (377%)
+0.5 mm austenitic stainless steel sheet against the lid: drag 0.0003 N s/m (1% of the coils' mean damping); against the base: 0.0024 (9%)
+0.5 mm aluminium sheet 1 mm clear of the lid: 2% of the coils' mean damping
+0.5 mm aluminium sheet 2 mm clear of the lid: 0% of the coils' mean damping
+0.5 mm aluminium sheet 3 mm clear of the lid: 0% of the coils' mean damping
+pull toward a 0.05 mm shield foil 0.30 mm above the magnets: about 1.5 N if saturated, 5 N ideal-plate bound (shuttle weight 0.014 N)
+
+=== Earlier layout: tungsten carrier, two coils ===
+moving mass 2.95 g | 2 coils x 600 turns | wire 30 um | 286 ohm per coil, 572 ohm in series
+peak Bz at coil mid-plane 0.30 T | EMF constant peak 2.94 V s/m
+electrical damping, coils shorted: peak 0.0151, stroke mean 0.0047 N s/m
+eddy drag: lid 0.00039, base 0.00017 N s/m (titanium grade 5, 0.20 mm)
+excitation                   matched uW  doubler uW @V   bridge uW @V   EMF pk  v pk m/s  moving
+sine 3 m/s2, 2 Hz, level            4.8      0.8 @0.10      0.0 @0.05     0.34     0.150     71%
+sine 1.5 m/s2, 2 Hz, level          0.0      0.0 @0.10      0.0 @0.05     0.00     0.001     15%
+sine 5 m/s2, 2 Hz, level            7.5      2.4 @0.30      0.6 @0.10     0.55     0.245     56%
+tilt +/-25 deg, 1 Hz                3.0      0.7 @0.20      0.1 @0.05     0.45     0.199     34%
+sine 1 m/s2, 2 Hz, level            0.0      0.0 @0.10      0.0 @0.05     0.00     0.000      0%
+mechanical ceiling 4 f m a Z at 3 m/s2, 2 Hz: 354 uW
+stray |B| above the lid: 1 mm: 139 mT, 2 mm: 67.3 mT, 5 mm: 11.8 mT, 10 mm: 1.74 mT, 20 mm: 0.211 mT
+field in the module plane, largest over the stroke (change as the shuttle moves): 20 mm: 3860 uT (3621 uT), 30 mm: 239 uT (189 uT), 50 mm: 17 uT (10 uT), 80 mm: 2 uT (1 uT)
+0.5 mm aluminium sheet against the lid: drag 0.0235 N s/m (500% of the coils' mean damping); against the base: 0.0112 (239%)
+0.5 mm copper sheet against the lid: drag 0.0545 N s/m (1160% of the coils' mean damping); against the base: 0.0260 (554%)
+0.5 mm austenitic stainless steel sheet against the lid: drag 0.0013 N s/m (27% of the coils' mean damping); against the base: 0.0006 (13%)
+0.5 mm aluminium sheet 1 mm clear of the lid: 120% of the coils' mean damping
+0.5 mm aluminium sheet 2 mm clear of the lid: 33% of the coils' mean damping
+0.5 mm aluminium sheet 3 mm clear of the lid: 10% of the coils' mean damping
+pull toward a 0.05 mm shield foil 0.30 mm above the magnets: about 0.8 N if saturated, 9 N ideal-plate bound (shuttle weight 0.029 N)

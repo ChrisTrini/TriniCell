@@ -1,0 +1,39 @@
+part_no,assembly,description,qty,material,size_mm,volume_mm3,density_g_cm3,mass_each_g,mass_total_g,note
+TRINICELL-H01,1 Harvester,"Harvester base plate, 0.20 mm",1,"Titanium Gr5 (Ti-6Al-4V), non-magnetic",40.00 x 11.00 x 0.20,88.0,4.43,0.39,0.39,High-resistivity alloy keeps eddy-current drag low; do not substitute aluminium or copper
+TRINICELL-H02,1 Harvester,"Moulded perimeter frame, 0.30 mm wall, sealed debris containment",1,"LCP, glass filled",40.00 x 11.00 x 2.40,71.74,1.6,0.115,0.115,
+TRINICELL-H03,1 Harvester,Glide rail with running ledge (integral with frame in production),2,"LCP, glass filled",39.40 x 1.20 x 2.25,66.19,1.6,0.106,0.212,Ledge sets the 0.35 mm gap between coils and magnets
+TRINICELL-H04,1 Harvester,"Coil carrier flex, 0.15 mm, full cavity floor",1,Polyimide flex,39.20 x 10.20 x 0.15,59.98,1.42,0.085,0.085,
+TRINICELL-H05,1 Harvester,"Wound air-core coil, about 1000 turns of 20 um wire, four in series, same winding sense",4,Enamelled copper (60% fill),5.70 x 7.60 x 0.35,7.41,8.96,0.066,0.264,"Experiment range 600-1400 turns of 17-27 um wire. Turn count sets voltage, copper volume sets power"
+TRINICELL-H06,1 Harvester,"Shuttle frame 24 x 7 x 1.2 mm, 0.6 mm end walls, 0.4 mm side walls",1,Titanium Gr5 (Ti-6Al-4V),24.00 x 7.00 x 1.20,31.7,4.43,0.14,0.14,Carries the magnets and takes the end-stop load
+TRINICELL-H07,1 Harvester,"Magnet 3.8 x 6.2 x 1.2 mm, through-thickness, alternating poles on 3.8 mm pitch",6,"NdFeB N52, Ni coated",3.80 x 6.20 x 1.20,28.27,7.5,0.212,1.272,Use a higher-coercivity grade (N48H class) where the module can exceed about 60 C
+TRINICELL-H08,1 Harvester,"Glide pad, runs on the rail ledge, moulded onto the shuttle frame",4,PTFE-filled POM,3.00 x 1.00 x 1.60,4.8,1.5,0.007,0.028,
+TRINICELL-H09,1 Harvester,"Non-conductive compliant travel stop, seated on the ledges and bonded to the end wall",2,Silicone 40A,2.70 x 9.00 x 1.50,36.45,1.15,0.042,0.084,
+TRINICELL-H10,1 Harvester,"Harvester lid, 0.20 mm, bonded seal",1,"Titanium Gr5 (Ti-6Al-4V), non-magnetic",40.00 x 11.00 x 0.20,88.0,4.43,0.39,0.39,
+TRINICELL-E01,2 Control board,"Rigid-flex PCB, 4 layer, 0.40 mm rigid section",1,Polyimide / FR4 rigid-flex,20.00 x 14.00 x 0.40,112.0,1.9,0.213,0.213,
+TRINICELL-E02,2 Control board,"Energy-harvesting PMIC, AEM30940 class, QFN28 5x5",1,QFN package,5.00 x 5.00 x 0.85,21.25,3.0,0.064,0.064,Cold start 380 mV / 3 uW is a component condition
+TRINICELL-E03,2 Control board,"Output buck-boost, TPS63900 class, 2.5x2.5",1,WSON package,2.50 x 2.50 x 0.80,5.0,3.0,0.015,0.015,
+TRINICELL-E04,2 Control board,"Low-power energy-scheduler MCU, SAM L21 class",1,Chip-scale package,3.00 x 3.00 x 0.50,4.5,2.6,0.012,0.012,"Package outline is an allocation, not a catalogue dimension"
+TRINICELL-E05,2 Control board,"Low-Vf Schottky, voltage-doubler rectifier",2,SOD-923 class,1.00 x 0.60 x 0.45,0.27,3.0,0.001,0.002,
+TRINICELL-E06,2 Control board,Low-leakage overvoltage clamp,1,SOD-923 class,1.00 x 0.60 x 0.45,0.27,3.0,0.001,0.001,
+TRINICELL-E07,2 Control board,"10 uH boost inductor, 2.0x1.6x1.0",1,Ferrite,2.00 x 1.60 x 1.00,3.2,5.0,0.016,0.016,
+TRINICELL-E08,2 Control board,"2.2 uH converter inductor, 2.0x1.6x1.0",1,Ferrite,2.00 x 1.60 x 1.00,3.2,5.0,0.016,0.016,
+TRINICELL-E09,2 Control board,Voltage-doubler reservoir MLCC,2,MLCC 0805,2.00 x 1.25 x 0.95,2.37,5.5,0.013,0.026,
+TRINICELL-E10,2 Control board,Output burst-support MLCC,1,MLCC 0805,2.00 x 1.25 x 0.95,2.37,5.5,0.013,0.013,
+TRINICELL-E11,2 Control board,32.768 kHz crystal 1.6x1.0,1,Ceramic / metal,1.60 x 1.00 x 0.50,0.8,4.0,0.003,0.003,
+TRINICELL-E12,2 Control board,Cell protection IC + FETs,1,DFN,1.50 x 1.50 x 0.50,1.12,3.0,0.003,0.003,
+TRINICELL-E13,2 Control board,NTC thermistor 0402,1,NTC 0402,1.00 x 0.50 x 0.50,0.25,5.0,0.001,0.001,
+TRINICELL-E14,2 Control board,Ultra-low-leakage load switch (NFC / location rail),2,WLCSP,1.50 x 1.50 x 0.50,1.12,2.6,0.003,0.006,
+TRINICELL-E15,2 Control board,Power-off signal isolation (no backfeed via I2C/SPI/UART/IRQ),1,X2QFN,2.00 x 1.40 x 0.50,1.4,3.0,0.004,0.004,
+TRINICELL-E16,2 Control board,0201 / 0402 resistors and capacitors,10,Chip passives,1.00 x 0.50 x 0.50,0.25,4.5,0.001,0.01,
+TRINICELL-E17,2 Control board,"Board-to-board connector to phone main logic (host charge in, NFC / location rails, mailbox)",1,LCP + Cu alloy,6.00 x 1.60 x 0.80,7.68,3.0,0.023,0.023,OEM-defined pinout
+TRINICELL-E18,2 Control board,"Host charge path: linear charger, BQ25100 class, current-limited, reverse-blocking",1,WLCSP,1.60 x 0.90 x 0.50,0.72,2.6,0.002,0.002,Tops the reserve up from the phone's charging rail at about 10 mA
+TRINICELL-C01,3 Reserve cell,"Custom Li-ion pouch cell, 10 mAh, 3.7 V nom (37 mWh), swelling clearance above",1,Li-ion pouch,20.00 x 12.00 x 1.50,360.0,1.95,0.702,0.702,"Custom supplier target, not a catalogue part"
+TRINICELL-C02,3 Reserve cell,"Cell tab (Al + / Ni -), welded to the flex bridge",2,Al / Ni foil,2.00 x 1.50 x 0.10,0.3,5.0,0.002,0.004,
+TRINICELL-C03,3 Reserve cell,Pull-tab adhesive and insulation (cell carries no shuttle load path),1,PSA / PI film,18.00 x 10.00 x 0.05,9.0,1.2,0.011,0.011,
+TRINICELL-F01,4 Flex / interconnect,"Flex tail, generator output to rectifier, through a sealed slot in the frame wall",1,Polyimide flex + Cu,6.00 x 2.20 x 0.12,1.58,2.2,0.003,0.003,Continuation of the coil carrier; laminated into the rigid-flex board
+TRINICELL-F02,4 Flex / interconnect,"Flex bridge, board to cell tabs (strain-relieved)",1,Polyimide flex + Cu,2.60 x 7.00 x 0.12,2.18,2.2,0.005,0.005,
+SUBTOTAL,1 Harvester,,,,,,,,2.98,
+SUBTOTAL,2 Control board,,,,,,,,0.43,
+SUBTOTAL,3 Reserve cell,,,,,,,,0.717,
+SUBTOTAL,4 Flex / interconnect,,,,,,,,0.008,
+TOTAL,,"Modelled mass (excl. adhesives, solder, design allowance)",,,,,,,4.135,

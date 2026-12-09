@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this design, please cite it as below."
+title: "TriniCell: a motion-charged reserve power module for smartphones"
+type: dataset
+authors:
+  - family-names: Boodoosingh
+    given-names: Christopher
+version: 0.1.0
+date-released: 2026-12-08
+license: CERN-OHL-P-2.0
+abstract: >-
+  Open hardware concept design for a module that fits inside a smartphone,
+  harvests energy from walking motion with a linear electromagnetic generator,
+  and stores it in a reserve cell separate from the main battery. The reserve
+  is also filled from the normal charger and powers only NFC wallet
+  transactions and location after the main battery is exhausted. Includes a
+  3D model, parametric build script, parts list, a first-order model of the
+  generator and a full design disclosure. Concept stage: nothing has been
+  built or measured.
+keywords:
+  - open hardware
+  - energy harvesting
+  - smartphone
+  - NFC
+  - reserve battery
+  - electromagnetic generator
+  - defensive publication

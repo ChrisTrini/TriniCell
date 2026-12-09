@@ -1,0 +1,15 @@
+TriniCell geometry check, written by build_trinicell.py. Dimensions in mm.
+Harvester thickness stack (mm): 0.20 + 0.15 + 0.35 + 0.35 + 1.20 + 0.35 + 0.20 = 2.80
+Interference: 79 solids checked pairwise with the shuttle at -5.0, 0 and +5.0 mm
+intended: C01_Reserve_Cell / C02_Cell_Tab_+ - tab is sealed into the cell edge
+intended: C01_Reserve_Cell / C02_Cell_Tab_- - tab is sealed into the cell edge
+intended: E01_Rigid_Flex_PCB / F01_Flex_Coil_to_Board - flex tail is a layer of the rigid-flex board
+intended: F01_Flex_Coil_to_Board / H02_Frame_Walls - flex tail passes through a sealed slot in the frame wall
+Harvester 40 x 11 x 2.8: x 3.00..43.00, y 16.00..27.00, z 0.00..2.80 ok
+Shuttle with pads, swept over its travel, inside the cavity: x 6.00..40.00, y 17.00..26.00, z 0.90..2.50 ok
+Control board 20 x 14 x 1.4: x 2.00..22.00, y 1.00..15.00, z 0.00..1.40 ok
+Reserve cell 20 x 12 x 1.5 (tabs and adhesive excluded): x 24.00..44.00, y 2.00..14.00, z 0.00..1.50 ok
+Whole module in the 46 x 30 x 2.8 footprint (0.05 mm cell adhesive below datum): x 2.00..44.00, y 1.00..27.00, z -0.05..2.80 ok
+Coil-to-magnet gap 0.35 mm, shuttle vertical play 0.10 mm, side play 0.10 mm per side, travel +/- 5.0 mm, stop thickness 2.70 mm
+RESULT: PASS
+Modelled mass (g): 1 Harvester 2.980, 2 Control board 0.430, 3 Reserve cell 0.717, 4 Flex / interconnect 0.008, total 4.135, moving shuttle 1.441
